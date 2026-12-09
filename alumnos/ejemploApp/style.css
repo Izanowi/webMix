@@ -1,0 +1,126 @@
+
+body {
+    margin: 0;
+    padding: 30px;
+    background-color: #eef2f7;
+    color: #202b3c;
+    font-family: Arial, sans-serif;
+}
+
+.contenedor {
+    max-width: 850px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+h1 {
+    font-size: 32px;
+}
+
+.tarjeta {
+    margin-top: 25px;
+    padding: 25px;
+    border-radius: 15px;
+    background-color: white;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.texto-referencia {
+    padding: 18px;
+    border: 1px solid #dce2ed;
+    border-radius: 10px;
+    background-color: #f5f7ff;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.estadisticas {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.estadistica {
+    display: flex;
+    flex-direction: column;
+    padding: 15px 5px;
+    border-radius: 10px;
+    background-color: #eef0ff;
+}
+
+.estadistica span {
+    color: #657187;
+    font-size: 14px;
+}
+
+.estadistica strong {
+    margin: 8px 0;
+    color: #4054c5;
+    font-size: 26px;
+}
+
+.estadistica small {
+    color: #657187;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+    text-align: left;
+}
+
+textarea {
+    width: 100%;
+    min-height: 140px;
+    padding: 12px;
+    box-sizing: border-box;
+    border: 1px solid #cbd3e1;
+    border-radius: 10px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    resize: vertical;
+}
+
+textarea:focus {
+    outline: 2px solid #5265d8;
+}
+
+button {
+    margin: 15px 5px;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 8px;
+    background-color: #5265d8;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #4054c5;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#botonReiniciar {
+    background-color: #657187;
+}
+
+#mensaje {
+    color: #657187;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    .estadisticas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
