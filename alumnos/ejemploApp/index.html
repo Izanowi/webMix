@@ -1,71 +1,124 @@
 
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Test de velocidad de escritura</title>
+    <title>TYPEFLOW | Test de mecanografía</title>
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
+
 <body>
+
+    <header class="cabecera">
+        <div class="logo">
+            <span class="icono-logo">⌨</span>
+            TYPEFLOW
+        </div>
+
+        <span class="etiqueta">TEST DE MECANOGRAFÍA</span>
+    </header>
 
     <main class="contenedor">
 
-        <h1>Test de velocidad de escritura</h1>
-        <p>Comprueba tu velocidad y precisión al escribir.</p>
+        <section class="introduccion">
+            <p class="subtitulo">ENTRENAMIENTO DE ESCRITURA</p>
+
+            <h1>Mejora tu velocidad<br>
+                de <span>escritura.</span>
+            </h1>
+
+            <p class="descripcion">
+                Pon a prueba tu habilidad con el teclado.
+                Escribe el texto correctamente y consigue
+                la mayor velocidad posible.
+            </p>
+        </section>
 
         <section class="tarjeta">
 
-            <h2>Texto que debes escribir</h2>
+            <div class="cabecera-tarjeta">
+                <div>
+                    <span class="numero-prueba">PRUEBA 01</span>
+                    <h2>Texto de práctica</h2>
+                </div>
 
-            <p id="textoReferencia" class="texto-referencia"></p>
+                <div class="duracion">
+                    <span class="punto"></span>
+                    60 segundos
+                </div>
+            </div>
+
+            <div id="textoReferencia" class="texto-referencia"></div>
+
+            <div class="progreso">
+                <div id="barraProgreso"></div>
+            </div>
 
             <div class="estadisticas">
 
                 <div class="estadistica">
-                    <span>Tiempo</span>
-                    <strong id="tiempo">60</strong>
-                    <small>segundos</small>
+                    <span class="nombre">TIEMPO</span>
+                    <strong id="tiempo">01:00</strong>
                 </div>
 
                 <div class="estadistica">
-                    <span>Velocidad</span>
+                    <span class="nombre">VELOCIDAD</span>
                     <strong id="palabrasPorMinuto">0</strong>
-                    <small>palabras/min</small>
+                    <small>PPM</small>
                 </div>
 
                 <div class="estadistica">
-                    <span>Errores</span>
+                    <span class="nombre">ERRORES</span>
                     <strong id="errores">0</strong>
-                    <small>caracteres</small>
                 </div>
 
                 <div class="estadistica">
-                    <span>Precisión</span>
+                    <span class="nombre">PRECISIÓN</span>
                     <strong id="precision">0%</strong>
-                    <small>aciertos</small>
                 </div>
 
             </div>
 
-            <label for="textoUsuario">Escribe aquí:</label>
+            <label for="textoUsuario">TU ZONA DE ESCRITURA</label>
 
             <textarea
                 id="textoUsuario"
-                placeholder="Pulsa comenzar para empezar..."
+                placeholder="Pulsa comenzar y empieza a escribir aquí..."
                 disabled
-                spellcheck="false">
-            </textarea>
+                spellcheck="false"
+                autocomplete="off"
+            ></textarea>
 
             <div class="botones">
-                <button id="botonComenzar">Comenzar</button>
-                <button id="botonReiniciar">Reiniciar</button>
+
+                <button id="botonComenzar" class="boton-principal">
+                    Comenzar prueba
+                </button>
+
+                <button id="botonReiniciar" class="boton-secundario">
+                    Reiniciar
+                </button>
+
             </div>
 
-            <p id="mensaje">Pulsa comenzar cuando estés preparado.</p>
+            <p id="mensaje" class="mensaje">
+                Pulsa comenzar cuando estés preparado.
+            </p>
+
+            <div class="leyenda">
+                <span><i class="verde"></i> Correcto</span>
+                <span><i class="rojo"></i> Incorrecto</span>
+                <span><i class="azul"></i> Posición actual</span>
+            </div>
 
         </section>
+
+        <footer>
+            TYPEFLOW · Practica, mejora y supera tus límites.
+        </footer>
 
     </main>
 
