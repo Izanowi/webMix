@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test de velocidad de escritura</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="contenedor">
+
+        <h1>Test de velocidad de escritura</h1>
+        <p>Comprueba tu velocidad y precisión al escribir.</p>
+
+        <section class="tarjeta">
+
+            <h2>Texto que debes escribir</h2>
+
+            <p id="textoReferencia" class="texto-referencia"></p>
+
+            <div class="estadisticas">
+
+                <div class="estadistica">
+                    <span>Tiempo</span>
+                    <strong id="tiempo">60</strong>
+                    <small>segundos</small>
+                </div>
+
+                <div class="estadistica">
+                    <span>Velocidad</span>
+                    <strong id="palabrasPorMinuto">0</strong>
+                    <small>palabras/min</small>
+                </div>
+
+                <div class="estadistica">
+                    <span>Errores</span>
+                    <strong id="errores">0</strong>
+                    <small>caracteres</small>
+                </div>
+
+                <div class="estadistica">
+                    <span>Precisión</span>
+                    <strong id="precision">0%</strong>
+                    <small>aciertos</small>
+                </div>
+
+            </div>
+
+            <label for="textoUsuario">Escribe aquí:</label>
+
+            <textarea
+                id="textoUsuario"
+                placeholder="Pulsa comenzar para empezar..."
+                disabled
+                spellcheck="false">
+            </textarea>
+
+            <div class="botones">
+                <button id="botonComenzar">Comenzar</button>
+                <button id="botonReiniciar">Reiniciar</button>
+            </div>
+
+            <p id="mensaje">Pulsa comenzar cuando estés preparado.</p>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
